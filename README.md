@@ -48,8 +48,6 @@ ML deployment · model serving · scalable RAG · AI infrastructure
 **1337 / UM6P — 42 Curriculum**
 
 Focused on software engineering, algorithms, systems programming and practical project development.
-### Certificates
-[![Boot.dev Learn Docker certificate](https://api.boot.dev/v1/static/certificate/99b9c302-b689-4602-bf28-162415fea31e)](https://www.boot.dev/certificates/99b9c302-b689-4602-bf28-162415fea31e)
 ### Let's Connect
 
 I'm interested in **AI/ML engineering, LLM applications, RAG systems, and software infrastructure**.
